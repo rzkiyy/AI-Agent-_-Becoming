@@ -1,0 +1,6 @@
+{
+  "name": "BECOMING — Personal Operating System",
+  "description": "Personal context import, review, and Gemini-grounded advisor workspace for an Applied AI and Data Science development journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
